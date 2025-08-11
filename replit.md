@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern, professional portfolio website built with React, Express.js, and TypeScript. The application features a sleek single-page design showcasing professional services, portfolio projects, testimonials, and a contact form. The website uses a full-stack architecture with a PostgreSQL database for storing contact form submissions and implements modern UI components with shadcn/ui and Tailwind CSS.
+This is a modern, professional portfolio website built with React, Express.js, and TypeScript. The application features a sleek design showcasing professional services, portfolio projects, testimonials, contact functionality, and a comprehensive blog system. The website uses a full-stack architecture with PostgreSQL database capabilities for storing contact submissions and blog content, implementing modern UI components with shadcn/ui and Tailwind CSS.
 
 ## User Preferences
 
@@ -11,26 +11,29 @@ Preferred communication style: Simple, everyday language.
 ## System Architecture
 
 ### Frontend Architecture
-- **React with TypeScript**: Single-page application using functional components and hooks
-- **Routing**: Uses Wouter for lightweight client-side routing
+- **React with TypeScript**: Multi-page application using functional components and hooks
+- **Routing**: Uses Wouter for lightweight client-side routing (/blog, /blog/:slug, /admin/blog)
 - **State Management**: TanStack Query for server state management and React hooks for local state
 - **UI Framework**: shadcn/ui components built on Radix UI primitives for accessibility
 - **Styling**: Tailwind CSS with custom design tokens and responsive design
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
+- **Blog System**: Full-featured blog with content management, categorization, and publishing workflow
 
 ### Backend Architecture
 - **Express.js Server**: RESTful API with TypeScript for type safety
 - **Database Layer**: Drizzle ORM with PostgreSQL for data persistence
 - **Storage Interface**: Abstracted storage layer with in-memory fallback for development
-- **API Endpoints**: Contact form submission and retrieval endpoints
+- **API Endpoints**: Contact form, blog CRUD operations, and content management endpoints
 - **Error Handling**: Centralized error handling with proper HTTP status codes
+- **Blog API**: Full REST API for blog posts with filtering, categorization, and publishing status
 
 ### Design System
 - **Color Scheme**: Professional palette with charcoal, electric blue, and neutral grays
 - **Typography**: Inter font family with semantic font weights
-- **Components**: Modular component structure (Hero, About, Portfolio, Contact, etc.)
+- **Components**: Modular component structure (Hero, About, Portfolio, Blog, Contact, etc.)
 - **Responsive Design**: Mobile-first approach with breakpoint-based layouts
 - **Animations**: Subtle hover effects and smooth scrolling navigation
+- **Blog Design**: Modern card-based layout with featured images, categories, and reading time
 
 ### Development Tools
 - **Build System**: Vite for fast development and optimized production builds
@@ -68,6 +71,17 @@ Preferred communication style: Simple, everyday language.
 
 ### Additional Libraries
 - **TanStack Query**: Server state management and caching
-- **Date-fns**: Lightweight date utility library
+- **Date-fns**: Lightweight date utility library for blog post timestamps
 - **Class Variance Authority**: Utility for creating component variants
 - **Wouter**: Minimalist routing library for React
+
+## Recent Changes
+
+### Blog System Implementation (January 2025)
+- **Database Schema**: Added blog_posts table with comprehensive fields (title, slug, content, category, tags, publish status)
+- **API Layer**: Full REST API with CRUD operations, filtering by category/status, and slug-based retrieval
+- **Frontend Pages**: Blog listing (/blog), individual post view (/blog/:slug), and admin interface (/admin/blog)
+- **Content Management**: Rich blog admin interface with create/edit/delete functionality and status management
+- **Sample Content**: Seeded with professional articles on strategy, leadership, and innovation
+- **Navigation**: Integrated blog section into main navigation and home page
+- **Design Integration**: Blog components follow existing design system and responsive patterns

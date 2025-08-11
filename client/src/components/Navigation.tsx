@@ -52,6 +52,12 @@ export default function Navigation() {
                 Portfolio
               </button>
               <button 
+                onClick={() => scrollToSection("blog")}
+                className="text-text-grey hover:text-electric-blue transition-colors duration-200 font-medium"
+              >
+                Blog
+              </button>
+              <button 
                 onClick={() => scrollToSection("contact")}
                 className="text-text-grey hover:text-electric-blue transition-colors duration-200 font-medium"
               >
@@ -98,6 +104,12 @@ export default function Navigation() {
                 className="block px-3 py-2 text-text-grey hover:text-electric-blue transition-colors duration-200 font-medium w-full text-left"
               >
                 Portfolio
+              </button>
+              <button 
+                onClick={() => scrollToSection("blog")}
+                className="block px-3 py-2 text-text-grey hover:text-electric-blue transition-colors duration-200 font-medium w-full text-left"
+              >
+                Blog
               </button>
               <button 
                 onClick={() => scrollToSection("contact")}
