@@ -1,19 +1,19 @@
 export default function Stats() {
   const stats = [
     {
-      number: "50+",
-      title: "Projects Completed",
-      subtitle: "Successfully Delivered"
+      number: "$250M+",
+      title: "Properties Sold",
+      subtitle: "In Sales Volume"
     },
     {
-      number: "100+",
-      title: "Satisfied Clients",
-      subtitle: "Building Relationships"
+      number: "150+",
+      title: "Happy Clients",
+      subtitle: "Successful Transactions"
     },
     {
       number: "5+",
       title: "Years Experience",
-      subtitle: "Professional Growth"
+      subtitle: "Luxury Real Estate"
     }
   ];
 

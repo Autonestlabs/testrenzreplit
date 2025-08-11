@@ -1,8 +1,8 @@
-# Personal Portfolio Website - Renzo Delzo
+# Luxury Real Estate Website - Renzo Delzo
 
 ## Overview
 
-This is a modern, professional portfolio website built with React, Express.js, and TypeScript. The application features a sleek design showcasing professional services, portfolio projects, testimonials, contact functionality, and a comprehensive blog system. The website uses a full-stack architecture with PostgreSQL database capabilities for storing contact submissions and blog content, implementing modern UI components with shadcn/ui and Tailwind CSS.
+This is a modern, professional real estate website built with React, Express.js, and TypeScript. The application features a sleek design showcasing luxury property listings, MLS integration, real estate services, client testimonials, and comprehensive market insights. The website uses a full-stack architecture with PostgreSQL database capabilities for storing property listings, client information, and blog content, implementing modern UI components with shadcn/ui and Tailwind CSS optimized for real estate professionals.
 
 ## User Preferences
 

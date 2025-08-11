@@ -13,13 +13,13 @@ export default function About() {
               Meet Renzo Delzo
             </h2>
             <h3 className="text-xl text-electric-blue font-semibold mb-6">
-              Professional Excellence & Innovation
+              Luxury Real Estate Specialist
             </h3>
             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
-              With over 5 years of experience in delivering exceptional results, I specialize in strategic planning, creative problem-solving, and building lasting professional relationships. My approach combines analytical thinking with creative innovation to achieve outstanding outcomes.
+              With over 5 years of experience in premium real estate markets, I specialize in luxury residential properties, investment analysis, and market expertise. My approach combines deep market knowledge with innovative technology to deliver exceptional results for my clients.
             </p>
             <p className="text-lg text-gray-700 mb-8 leading-relaxed">
-              I believe in the power of collaboration and continuous learning. Whether working with startups or established organizations, I bring dedication, expertise, and a commitment to excellence that sets new standards in every project.
+              I believe in building lasting relationships through transparent communication and personalized service. Whether you're buying your dream home, selling a luxury property, or exploring investment opportunities, I bring dedication, market expertise, and a commitment to excellence.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -27,21 +27,21 @@ export default function About() {
                 <div className="text-electric-blue text-2xl mb-3">
                   <Lightbulb className="w-8 h-8" />
                 </div>
-                <h4 className="font-semibold text-charcoal mb-2">Strategic Thinking</h4>
-                <p className="text-sm text-gray-600">Innovative solutions for complex challenges</p>
+                <h4 className="font-semibold text-charcoal mb-2">Market Analysis</h4>
+                <p className="text-sm text-gray-600">Data-driven insights for optimal pricing</p>
               </div>
 
               <div className="bg-white p-6 rounded-xl shadow-sm">
                 <div className="text-electric-blue text-2xl mb-3">
                   <Users className="w-8 h-8" />
                 </div>
-                <h4 className="font-semibold text-charcoal mb-2">Team Leadership</h4>
-                <p className="text-sm text-gray-600">Building and inspiring high-performance teams</p>
+                <h4 className="font-semibold text-charcoal mb-2">Client Relations</h4>
+                <p className="text-sm text-gray-600">Personalized service and ongoing support</p>
               </div>
             </div>
 
             <button className="bg-electric-blue hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-200 transform hover:scale-105 shadow-lg">
-              Learn More About My Experience
+              Schedule a Property Consultation
             </button>
           </div>
 

@@ -2,7 +2,7 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
 import About from "@/components/About";
-import Portfolio from "@/components/Portfolio";
+import FeaturedListings from "@/components/FeaturedListings";
 import RealEstateMLS from "@/components/RealEstateMLS";
 import Blog from "@/components/Blog";
 import Testimonials from "@/components/Testimonials";
@@ -17,7 +17,7 @@ export default function Home() {
       <Hero />
       <Stats />
       <About />
-      <Portfolio />
+      <FeaturedListings />
       <RealEstateMLS />
       <Blog limit={3} showHeader={true} />
       <Testimonials />
