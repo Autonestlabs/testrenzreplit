@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
 import About from "@/components/About";
 import Portfolio from "@/components/Portfolio";
+import RealEstateMLS from "@/components/RealEstateMLS";
 import Blog from "@/components/Blog";
 import Testimonials from "@/components/Testimonials";
 import SocialIntegration from "@/components/SocialIntegration";
@@ -17,6 +18,7 @@ export default function Home() {
       <Stats />
       <About />
       <Portfolio />
+      <RealEstateMLS />
       <Blog limit={3} showHeader={true} />
       <Testimonials />
       <SocialIntegration />
