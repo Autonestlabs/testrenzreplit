@@ -1,11 +1,12 @@
 import { useQuery } from "@tanstack/react-query";
 import { useRoute, useLocation } from "wouter";
 import { BlogPost } from "@shared/schema";
-import { Calendar, Clock, Tag, ArrowLeft, Share2 } from "lucide-react";
+import { Calendar, Clock, Tag, ArrowLeft } from "lucide-react";
 import { format } from "date-fns";
 import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import SocialShare from "@/components/SocialShare";
 
 export default function BlogPostPage() {
   const [, params] = useRoute("/blog/:slug");
@@ -29,23 +30,7 @@ export default function BlogPostPage() {
     enabled: !!slug
   });
 
-  const sharePost = async () => {
-    if (navigator.share && post) {
-      try {
-        await navigator.share({
-          title: post.title,
-          text: post.excerpt,
-          url: window.location.href
-        });
-      } catch (err) {
-        // Fallback to copying URL
-        navigator.clipboard.writeText(window.location.href);
-      }
-    } else if (post) {
-      // Fallback to copying URL
-      navigator.clipboard.writeText(window.location.href);
-    }
-  };
+
 
   if (isLoading) {
     return (
@@ -181,15 +166,10 @@ export default function BlogPostPage() {
                 </div>
               </div>
               
-              <Button 
-                variant="outline"
-                size="sm"
-                onClick={sharePost}
-                className="text-electric-blue border-electric-blue hover:bg-electric-blue hover:text-white"
-              >
-                <Share2 className="w-4 h-4 mr-2" />
-                Share
-              </Button>
+              <SocialShare 
+                title={post.title}
+                description={post.excerpt}
+              />
             </div>
           </div>
 
@@ -229,13 +209,11 @@ export default function BlogPostPage() {
                 </div>
               </div>
               
-              <Button 
-                onClick={sharePost}
-                className="bg-electric-blue hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold"
-              >
-                <Share2 className="w-4 h-4 mr-2" />
-                Share Article
-              </Button>
+              <SocialShare 
+                title={post.title}
+                description={post.excerpt}
+                showTitle={true}
+              />
             </div>
           </div>
         </div>

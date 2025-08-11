@@ -35,17 +35,41 @@ export default function Hero() {
         </div>
 
         <div className="flex justify-center space-x-6 mt-12">
-          <a href="#" className="text-white hover:text-electric-blue transition-colors duration-200 text-2xl">
-            <Linkedin className="w-8 h-8" />
+          <a 
+            href="https://linkedin.com/in/renzodelzo" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="group text-white hover:text-electric-blue transition-all duration-300 transform hover:scale-110"
+            aria-label="Connect on LinkedIn"
+          >
+            <Linkedin className="w-8 h-8 group-hover:drop-shadow-lg" />
           </a>
-          <a href="#" className="text-white hover:text-electric-blue transition-colors duration-200 text-2xl">
-            <Twitter className="w-8 h-8" />
+          <a 
+            href="https://twitter.com/renzodelzo" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="group text-white hover:text-electric-blue transition-all duration-300 transform hover:scale-110"
+            aria-label="Follow on Twitter"
+          >
+            <Twitter className="w-8 h-8 group-hover:drop-shadow-lg" />
           </a>
-          <a href="#" className="text-white hover:text-electric-blue transition-colors duration-200 text-2xl">
-            <Instagram className="w-8 h-8" />
+          <a 
+            href="https://instagram.com/renzodelzo" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="group text-white hover:text-electric-blue transition-all duration-300 transform hover:scale-110"
+            aria-label="Follow on Instagram"
+          >
+            <Instagram className="w-8 h-8 group-hover:drop-shadow-lg" />
           </a>
-          <a href="#" className="text-white hover:text-electric-blue transition-colors duration-200 text-2xl">
-            <Github className="w-8 h-8" />
+          <a 
+            href="https://github.com/renzodelzo" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="group text-white hover:text-electric-blue transition-all duration-300 transform hover:scale-110"
+            aria-label="View GitHub Profile"
+          >
+            <Github className="w-8 h-8 group-hover:drop-shadow-lg" />
           </a>
         </div>
       </div>
