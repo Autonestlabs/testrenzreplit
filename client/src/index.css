@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100..900;1,100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(248, 15%, 98%);
+  --foreground: hsl(210, 7%, 20%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(210, 7%, 20%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 7%, 20%);
+  --primary: hsl(210, 7%, 10%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 100%);
+  --secondary-foreground: hsl(210, 7%, 10%);
+  --muted: hsl(248, 15%, 95%);
+  --muted-foreground: hsl(210, 7%, 46%);
+  --accent: hsl(217, 100%, 50%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
+  --ring: hsl(217, 100%, 50%);
+  --chart-1: hsl(217, 100%, 50%);
+  --chart-2: hsl(160, 60%, 45%);
+  --chart-3: hsl(30, 80%, 55%);
+  --chart-4: hsl(280, 65%, 60%);
+  --chart-5: hsl(340, 75%, 55%);
+  --radius: 0.5rem;
+  
+  /* Custom colors for the design */
+  --charcoal: hsl(0, 0%, 10%);
+  --pure-white: hsl(0, 0%, 100%);
+  --electric-blue: hsl(217, 100%, 50%);
+  --light-grey: hsl(210, 17%, 98%);
+  --text-grey: hsl(210, 7%, 20%);
+  
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+}
+
+.dark {
+  --background: hsl(210, 7%, 8%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(210, 7%, 12%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: hsl(210, 7%, 12%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --primary: hsl(0, 0%, 98%);
+  --primary-foreground: hsl(210, 7%, 8%);
+  --secondary: hsl(210, 7%, 15%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --muted: hsl(210, 7%, 15%);
+  --muted-foreground: hsl(215, 16%, 57%);
+  --accent: hsl(217, 100%, 60%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(0, 62%, 30%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(210, 7%, 20%);
+  --input: hsl(210, 7%, 20%);
+  --ring: hsl(217, 100%, 60%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .text-charcoal {
+    color: var(--charcoal);
+  }
+  .bg-charcoal {
+    background-color: var(--charcoal);
+  }
+  .text-electric-blue {
+    color: var(--electric-blue);
+  }
+  .bg-electric-blue {
+    background-color: var(--electric-blue);
+  }
+  .bg-light-grey {
+    background-color: var(--light-grey);
+  }
+  .text-grey {
+    color: var(--text-grey);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-bg {
+  background-image: linear-gradient(rgba(26, 26, 26, 0.6), rgba(26, 26, 26, 0.6)), url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
